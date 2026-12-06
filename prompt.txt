@@ -1,0 +1,1 @@
+Competition: rubiks-cube-solver-01-run-20261206 — "Build the best Rubik's Cube solver, 6 December 2026", $150, free entry, entries close 2026-12-08T00:00:00Z (08:00 CST Dec 8), result due ~2026-12-17. Work base: ~/workspace/make-fun/scan-20261206/rubiks-cube-solver-01-run-20261206/.
